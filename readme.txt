@@ -1,0 +1,1 @@
+This is a program was made to solve the two puzzles of Advent of Code 2025, exercise 6. You can add any similar problem just putting the input into numbers.txt, following the same pattern of the challenge given by AOC.
